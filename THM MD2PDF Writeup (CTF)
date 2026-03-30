@@ -1,1 +1,6 @@
-This is a Writeup for the MD2PDF CTF which can be found on TryHackMe
+This is a Writeup for the MD2PDF CTF which can be found on TryHackMe:
+Description:
+The MD2PDF CTF presents as a Website which is reachable over http and https, as well as an application on IP:5000, 
+which on the webroot shows the same functionality as the http website, albeit without CSS styling.
+The application (on both ports) has the endpoints / (webroot), /convert and /admin, which can be found using a tool
+like gobuster, since those are words that are included in most larger fuzzing wordlists.
